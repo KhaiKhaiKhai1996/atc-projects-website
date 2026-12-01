@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.atcprojects.com/sitemap.xml
+Sitemap: https://khaikhaikhai1996.github.io/atc-projects-website/sitemap.xml
